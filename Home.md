@@ -1,1 +1,3 @@
-Welcome to the Holiday-Games wiki!
+**Why even create this**
+
+A lot of people asked me why I made this when there are so many free applications out there that serve the same purpose. My response is that sure, there are plenty of applications out there that do this already, but they're almost all black boxes. Nobody really knows what happens to their email address, and their friends/family member's email addresses after putting them into the application. Maybe they get deleted, but I'd be willing to bet that most the time, they get added to spam email lists. I wanted something that I could trust and ran locally, so I figured it would be a fun little day project.
